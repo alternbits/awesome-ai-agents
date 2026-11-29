@@ -16,6 +16,7 @@ A curated list of AI agents, categorized into open-source projects and closed-so
 - [AutoGen](https://github.com/microsoft/autogen) - Multi-agent AI framework by Microsoft.
 - [CrewAI](https://github.com/joaomdmoura/crewai) - Framework for multi-agent orchestration.
 - [Agent4Rec](https://github.com/LehengTHU/Agent4Rec) - A recommender system simulator using 1,000 generative agents.
+- [Agent Barn](https://github.com/aai-labs/agent-barn) - Open-source control plane for running AI agent teams on your own Kubernetes cluster.
 - [AgentForge](https://github.com/DataBassGit/AgentForge) - LLM-agnostic platform for building and testing AI agents.
 - [AgentPilot](https://github.com/jbexta/AgentPilot) - Desktop app for building, managing, and chatting with AI agents.
 - [Agents](https://github.com/aiwaves-cn/agents) - Library/framework for building language agents.
