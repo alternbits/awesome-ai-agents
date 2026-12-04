@@ -1,0 +1,7 @@
+name: Nekko Agent
+slug: nekko-agent
+url: https://nekkoagent.com
+oneliner: Free, open-source local AI agent for coding and everyday work, with a built-in Rust model server and MCP/CLI support.
+main_category: open-source
+description: Built-in model server (Rust + llama.cpp) runs local LLMs on macOS, Windows and Linux. Connects to Ollama, LM Studio, vLLM, ChatGPT, Claude and OpenRouter. CLI and MCP server for Claude Code, Codex and Cursor.
+date_added: "2026-12-04"
