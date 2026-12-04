@@ -55,6 +55,10 @@ A curated list of AI agents, categorized into open-source projects and closed-so
 - [GPTSwarm](https://gptswarm.org/) - Optimizable graph-based AI agents.
 - [Upsonic](https://github.com/Upsonic/Upsonic) - Reliable agent framework that support MCP.
 
+## Closed-source Projects & Companies
+
+- [Present of AI](https://presentofai.com/mcp) - Read-only remote MCP server exposing a 5,200+ event CC BY 4.0 AI timeline dataset and daily 16,700+ AI job openings tracker.
+
 ---
 
 **License**: CC0
