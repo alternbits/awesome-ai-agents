@@ -54,6 +54,7 @@ A curated list of AI agents, categorized into open-source projects and closed-so
 - [Giselle](https://github.com/giselles-ai/giselle) - AI for Agentic Workflows. Human-AI Collaboration. Open Source.
 - [GPTSwarm](https://gptswarm.org/) - Optimizable graph-based AI agents.
 - [Upsonic](https://github.com/Upsonic/Upsonic) - Reliable agent framework that support MCP.
+- [IMBA Wallet Agent MCP](https://github.com/IMBAwallet/agent-mcp) - MIT-licensed hosted MCP servers (keyless docs + Ed25519 prepaid spend), OpenAPI 3.0.3, and Agent Skill for virtual Visa/Mastercard cards, 150+ country travel eSIMs, 20,000+ gift cards, and KYT screening with zero crypto-withdrawal endpoints.
 
 ---
 
