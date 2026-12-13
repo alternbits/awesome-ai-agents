@@ -1,0 +1,10 @@
+name: Holosol SuperRPC & FTL
+slug: holosol-superrpc
+url: https://github.com/staccDOTsol/holosol-adapters
+position: ordinary
+oneliner: Zero-API-key Solana and 13-EVM JSON-RPC plus 78-endpoint Solana DeFi MCP/x402 agent toolkit.
+description: Open-source TypeScript and Python adapters plus hosted Streamable HTTP MCP servers (holosol.xyz/mcp and ftl.holosol.xyz/mcp) enabling AI agents to call Solana and 13 EVM chains or 78 Solana DeFi endpoints per request via x402 USDC micropayments with no accounts or API keys.
+main_category: open-source
+categories: []
+date_added: 2026-12-13
+date_modified: 2026-12-13
