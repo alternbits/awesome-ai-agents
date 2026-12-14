@@ -1,0 +1,10 @@
+name: Health Vietnam
+slug: health-vietnam
+url: https://github.com/healthvietnam/healthvietnam.com
+position: ordinary
+oneliner: Open clinical/nutrition agent skills, A2A v1.0 agent, and zero-auth Remote MCP server.
+description: Health Vietnam provides 5 installable SKILL.md clinical & nutrition skills, a zero-auth Streamable HTTP Remote MCP server (https://healthvietnam.com/mcp), an A2A v1.0 agent card, 16 browser-private clinical calculators, and a 15-language medical reference directory (CC BY 4.0).
+main_category: open-source
+categories: []
+date_added: 2026-12-14
+date_modified: 2026-12-14
