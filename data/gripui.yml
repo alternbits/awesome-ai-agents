@@ -2,8 +2,8 @@ name: Grip (gripui)
 slug: gripui
 url: https://gripui.com/go/gh-alternbits-agents?to=pricing
 position: ordinary
-oneliner: Local browser automation CLI and stdio MCP server (Chrome CDP, Firefox BiDi) with structured page snapshots, numbered action refs, and human-agent handoff. Paid commercial license ($79/yr Solo Dev, $499/yr Pro Runner; no free tier).
-description: Local browser automation CLI and stdio MCP server (com.gripui/grip) from DOSAYGO that drives local Chrome over CDP or Firefox over WebDriver BiDi via structured page state (gripui hud) and numbered action refs (gripui do <n>), with mid-run human-drives/agent-drives handoff for logins, 2FA, and CAPTCHAs. Commercial license ($79/yr Solo Dev, $499/yr Pro Runner; no free tier or trial).
+oneliner: Local browser automation CLI and stdio MCP server (Chrome CDP, Firefox BiDi) with structured page snapshots, numbered action refs, and human-agent handoff. Paid commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier).
+description: Local browser automation CLI and stdio MCP server (com.gripui/grip) from DOSAYGO that drives local Chrome over CDP or Firefox over WebDriver BiDi via structured page state (gripui hud) and numbered action refs (gripui do <n>), with mid-run human-drives/agent-drives handoff for logins, 2FA, and CAPTCHAs. Commercial license ($129/yr Solo Dev, $499/yr Pro Runner; no free tier or trial).
 main_category: closed-source
 categories: []
 date_added: 2026-12-13
