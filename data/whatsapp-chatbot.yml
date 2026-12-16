@@ -1,0 +1,10 @@
+name: whatsapp-chatbot
+slug: whatsapp-chatbot
+url: https://github.com/bibinprathap/whatsapp-chatbot
+position: ordinary
+oneliner: WhatsApp ordering assistant with SQLite carts and optional OpenAI tool calling.
+description: A Node.js application using unofficial Baileys integration for menu flows and order handling; optional OpenAI processing requires a paid API key.
+main_category: open-source
+categories: []
+date_added: 2026-12-16
+date_modified: 2026-12-16
