@@ -1,0 +1,10 @@
+name: USPS Mail MCP
+slug: usps-mail-mcp
+url: https://github.com/FlicLabs/usps-mail-mcp
+position: ordinary
+oneliner: Zero-API-key MCP server and Agent Skill for sending real physical USPS letters, Handwritten Letters, Certified Mail, postcards, and EDDM drops via Stripe Checkout or Base USDC x402.
+description: Zero-API-key Streamable HTTP MCP server (https://mcpmails.com/mcp/physical, 17 tools), zero-dependency Node.js stdio CLI, and MIT Agent Skill for mailing real USPS First-Class letters ($2.49), Handwritten Letters in windowless envelopes with Forever stamps ($5.99), Certified Mail with Electronic Return Receipt ($12.99), photo postcards ($1.99), and EDDM carrier-route drops via 1-click Stripe Checkout or HTTP x402 Base Mainnet USDC.
+main_category: open-source
+categories: []
+date_added: 2026-12-16
+date_modified: 2026-12-16
