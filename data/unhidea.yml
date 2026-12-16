@@ -1,0 +1,10 @@
+name: Unhidea
+slug: unhidea
+url: https://unhidea.com/en/mcp
+position: ordinary
+oneliner: Independent institutional research commentary, live market intelligence desks, and a read-only Streamable HTTP Finance MCP v2.0 server (11 tools, 8 prompts).
+description: Unhidea covers global financial markets with institutional research commentary, cross-bank daily/weekly briefings, live market flash, macro and US earnings calendars, US Congress trades, SPX options risk monitoring, and a strictly read-only remote Streamable HTTP MCP v2.0 server (mcp.unhidea.com/mcp) with OAuth 2.0 (research:read) for Claude, Cursor, and ChatGPT.
+main_category: closed-source
+categories: []
+date_added: 2026-12-16
+date_modified: 2026-12-16
