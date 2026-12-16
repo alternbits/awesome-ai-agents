@@ -1,0 +1,10 @@
+name: CADground
+slug: cadground
+url: https://github.com/flatlogic/cadground
+position: ordinary
+oneliner: 3D agent harness for inspecting real-world scans, taking measurements and reconstructing editable CAD.
+description: Open-source local 3D workspace with a virtual camera, source measurements and editable CAD tools for AI agents through MCP.
+main_category: open-source
+categories: []
+date_added: 2026-12-17
+date_modified: 2026-12-17
