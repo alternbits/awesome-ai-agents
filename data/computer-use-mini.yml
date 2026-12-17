@@ -1,0 +1,9 @@
+name: computer-use-mini
+slug: computer-use-mini
+url: https://github.com/joenayer/computer-use-mini
+oneliner: Single-binary Rust MCP server for cross-platform desktop and signed-in Chrome automation.
+description: Single-binary safe Rust MCP server (MIT/Apache-2.0, ~8 MB) unifying native OS accessibility control on Windows, Linux, and macOS with signed-in Chrome MV3 automation (compact ARIA+DOM diffs), shell/PTY, and filesystem tools. Live on crates.io (cargo install mini-mcpd) and Official MCP Registry.
+main_category: open-source
+categories: []
+date_added: 2026-12-16
+date_modified: 2026-12-16
