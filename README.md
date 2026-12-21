@@ -64,3 +64,5 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 For AI agent-related SDKs, frameworks, and tools, see [Awesome SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents).
 
 External links: [Productivity AI Agents](https://productivity.directory/category/ai-agents) · [Top AI Agents](https://ohmyaiagent.com) · [There's an AI](https://theresanai.com/)
+
+- [SupaSEO MCP](https://github.com/Learnmore-smart/supaseo-mcp) - Free open-source (MIT) GEO/SEO technical audit MCP server (`npx -y supaseo-mcp`) for Claude Code, Codex, and Cursor: 4 zero-key local checks (AI crawler `robots.txt`, `/llms.txt`, sitemaps, SSR meta/JSON-LD/HTML) + optional SupaSEO cloud GEO tools.
