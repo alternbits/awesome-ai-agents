@@ -1,0 +1,9 @@
+name: ClickHouse Loom
+slug: clickhouse-loom
+url: https://github.com/ClickHouse/loom
+oneliner: Self-hosted context plane for coding agents combining shared memory, code search, and docs on ClickHouse.
+description: Open-source (Apache-2.0) self-hosted MCP server and context plane for coding agents (Claude Code, Codex, Cursor, Gemini CLI) that links shared memory, indexed code, and multi-connector company docs on one ClickHouse server and flags stale memories when code changes.
+main_category: open-source
+categories: []
+date_added: 2026-12-21
+date_modified: 2026-12-21
