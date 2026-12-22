@@ -55,6 +55,10 @@ A curated list of AI agents, categorized into open-source projects and closed-so
 - [GPTSwarm](https://gptswarm.org/) - Optimizable graph-based AI agents.
 - [Upsonic](https://github.com/Upsonic/Upsonic) - Reliable agent framework that support MCP.
 
+## Closed-source Projects & Companies
+
+- [Autotouch AI](https://www.autotouch.ai/) - AI-first B2B sales engagement platform with Research Tables, 5-provider verified email and mobile waterfall enrichment, multichannel sequences (email, LinkedIn, 6-line parallel & power dialer), Unified Inbox, 2-way Attio & HubSpot sync, and a remote Connected Apps MCP server.
+
 ---
 
 **License**: CC0
