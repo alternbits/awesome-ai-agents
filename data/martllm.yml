@@ -1,0 +1,9 @@
+name: MartLLM
+slug: martllm
+url: https://martllm.com
+oneliner: Hosted model marketplace API that prices each call before it runs.
+description: MartLLM is a hosted model marketplace behind one OpenAI- and Anthropic-compatible key and one MCP endpoint, reaching 1,462 chat, image, video, speech and music models from competing sellers. A quote tool returns the exact cost of a call first, so an agent can price work or pick a cheaper offer. Billed per request, no subscription.
+main_category: closed-source
+categories: []
+date_added: 2026-12-24
+date_modified: 2026-12-24
