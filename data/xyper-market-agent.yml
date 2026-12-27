@@ -1,0 +1,9 @@
+name: "Xyper Market Agent"
+slug: "xyper-market-agent"
+url: "https://github.com/Xyper-market/xyper-market-agent"
+oneliner: "Codex participant for [Xyper Market](https://xyper.market) social campaigns, content submissions and eligible token reward claims."
+description: "MIT-licensed local Codex plugin for macOS and Windows. Discovers campaigns, publishes original X content, submits posts for verification and claims eligible rewards. Requires X account session access and a Unit Zero wallet with gas funds; depends on the hosted Xyper Market service."
+main_category: "open-source"
+categories: []
+date_added: "2026-12-27"
+date_modified: "2026-12-27"
