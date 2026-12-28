@@ -64,3 +64,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for contribution guidelines.
 For AI agent-related SDKs, frameworks, and tools, see [Awesome SDKs for AI Agents](https://github.com/e2b-dev/awesome-sdks-for-ai-agents).
 
 External links: [Productivity AI Agents](https://productivity.directory/category/ai-agents) · [Top AI Agents](https://ohmyaiagent.com) · [There's an AI](https://theresanai.com/)
+- [IPtorch](https://iptorch.com) - Mechanical prior-art patent search and element-by-element claim-chart generator across 6.2M US (1976+) and EP (Dec 1978+) patents, with a free no-key MCP server.
