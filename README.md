@@ -18,6 +18,7 @@ A curated list of AI agents, categorized into open-source projects and closed-so
 - [Agent4Rec](https://github.com/LehengTHU/Agent4Rec) - A recommender system simulator using 1,000 generative agents.
 - [AgentForge](https://github.com/DataBassGit/AgentForge) - LLM-agnostic platform for building and testing AI agents.
 - [AgentPilot](https://github.com/jbexta/AgentPilot) - Desktop app for building, managing, and chatting with AI agents.
+- [Alook](https://github.com/alookai/alook) - Open-source (Apache-2.0) multiplayer team chat workspace where humans and local AI coding agents (Claude Code, Codex, OpenCode) collaborate in shared rooms.
 - [Agents](https://github.com/aiwaves-cn/agents) - Library/framework for building language agents.
 - [AgentVerse](https://github.com/OpenBMB/AgentVerse) - Platform for task-solving and simulation AI agents.
 - [AI Legion](https://github.com/eumemic/ai-legion) - Multi-agent system similar to AutoGPT.
